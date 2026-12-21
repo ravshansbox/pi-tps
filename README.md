@@ -19,8 +19,8 @@ For example, after an assistant response finishes, pi can show a notification su
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
